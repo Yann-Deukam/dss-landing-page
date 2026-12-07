@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#0b0b0c"/>
+  <text x="46" y="330" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="210" font-weight="700" letter-spacing="-14" fill="#f7f4ee">D</text>
+  <text x="196" y="330" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="210" font-weight="700" letter-spacing="-14" fill="#f7f4ee">S</text>
+  <text x="346" y="330" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="210" font-weight="700" letter-spacing="-14" fill="#e3b04b">S</text>
+  <rect x="0" y="500" width="512" height="12" fill="#c1121f"/>
+</svg>

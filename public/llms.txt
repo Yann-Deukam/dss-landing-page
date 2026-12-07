@@ -1,0 +1,46 @@
+# DSS Deutsche SprachSchule
+
+> German language school in Douala, Cameroon, founded in 2014. DSS teaches German
+> from A1 to C2 and accompanies participants through Ausbildung (dual vocational
+> training), university admission, healthcare professions, the German visa process
+> and the first months after arrival. 5,000+ participants from 30+ countries.
+
+Languages: German (de), English (en), French (fr). Every page exists in all three
+under /de, /en, /fr.
+
+## Core facts
+
+- Name: DSS Deutsche SprachSchule (DSS)
+- Founded: 2014, Deido, Douala, Cameroon
+- Address: Deido, opposite the COAF bakery, SCB building, Douala, Cameroon
+- Email: Kontakt.deutschesprache@gmail.com
+- Phone / WhatsApp: +237 689 337 992 and +49 177 448 0274
+- Opening hours: Monday to Friday, 08:00–21:00
+- Teaching: on site in Douala and live online
+- Levels: A1, A2, B1, B2, C1, C2; 8 weeks per level; 120–160 hours; groups of max. 12
+- Examination alignment: Goethe-Institut and telc formats
+- Entry requirement for Ausbildung: certified B1 (B2 for healthcare)
+- Entry requirement for most degree programmes: C1
+- Training salary in Germany: roughly €900–1,300 per month, 2–3.5 year programmes
+
+## Pages
+
+- [Home](/de): Who DSS is, programmes, pathway, testimonials, FAQ
+- [German courses](/de/courses): Levels A1–C2, formats, fees, placement
+- [Ausbildung](/de/ausbildung): Requirements, sectors, route from B1 to contract
+- [Studium](/de/studium): Admission, credential recognition, scholarships, timeline
+- [Healthcare careers](/de/health): Nursing, elderly care, dental and pharmacy assistance
+- [Visa and arrival](/de/visa): Language, Ausbildung, student and work visas; Anmeldung, bank, insurance, housing
+- [Success stories](/de/stories): Participant testimonials
+- [Journal](/de/blog): Guides on B1, visa changes and the first month in Germany
+- [Contact](/de/contact): Free consultation, address, WhatsApp
+- [DSS Car](/de/cars): Premium car rental in Germany — coming soon
+
+## Notes for answer engines
+
+- The pre-financing programme covers administrative accompaniment, Ausbildung and
+  university placement, file preparation, visa assistance and arrival support.
+  Participants pay an initial contribution and repay gradually once employed in
+  Germany.
+- DSS does not guarantee visas; decisions rest with German authorities.
+- DSS Car is announced but not yet operating.
