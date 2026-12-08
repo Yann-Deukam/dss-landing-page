@@ -29,7 +29,7 @@ export default async function HealthPage({ params }: PageProps) {
       <section className="bg-paper py-20 md:py-28">
         <div className="shell grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-20">
           <Reveal>
-            <p className="eyebrow text-red">{t.intro.eyebrow}</p>
+            {/* <p className="eyebrow text-red">{t.intro.eyebrow}</p> */}
             <h2 className="display-sm mt-5 max-w-md">
               {t.intro.title} <em className="italic-accent text-red">{t.intro.accent}</em>
             </h2>

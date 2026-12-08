@@ -34,7 +34,7 @@ export function Accordion({ items }: { items: Item[] }) {
                 </span>
                 <span
                   className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-ink/20 transition-all duration-500 ${
-                    isOpen ? 'rotate-45 border-red bg-red text-paper' : 'group-hover:border-ink/50'
+                    isOpen ? 'rotate-45 border-red text-red' : 'group-hover:border-ink/50'
                   }`}
                 >
                   <Plus className="h-3.5 w-3.5" />

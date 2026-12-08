@@ -100,8 +100,8 @@ export function Hero({ locale, slides, labels, stats }: HeroProps) {
       <div className="shell relative w-full pb-10 pt-32 md:pb-12 md:pt-40">
         <div ref={copyRef} className="max-w-3xl">
           <div data-hero-line className="flex flex-wrap items-center gap-3">
-            <span className="h-px w-8 bg-gold" />
-            <p className="text-[0.66rem] font-medium uppercase tracking-[0.24em] text-paper/70">{slide.kicker}</p>
+            {/* <span className="h-px w-8 bg-gold" /> */}
+            {/* <p className="text-[0.66rem] font-medium uppercase tracking-[0.24em] text-paper/70">{slide.kicker}</p> */}
           </div>
 
           <h1 className="display mt-6">
@@ -117,7 +117,7 @@ export function Hero({ locale, slides, labels, stats }: HeroProps) {
             {slide.body}
           </p>
 
-          <div data-hero-line className="mt-9 flex flex-wrap items-center gap-4">
+          <div data-hero-line className="mt-9 flex flex-wrap items-center gap-4 md:gap-6">
             <Link href={localePath(locale, slide.href)} className="btn btn--light">
               <span>
                 {slide.cta}

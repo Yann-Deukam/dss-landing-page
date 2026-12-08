@@ -36,7 +36,7 @@ export default async function AusbildungPage({ params }: PageProps) {
         <div className="shell grid gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
           <div>
             <Reveal>
-              <p className="eyebrow text-red">{t.intro.eyebrow}</p>
+              {/* <p className="eyebrow text-red">{t.intro.eyebrow}</p> */}
               <h2 className="display-sm mt-5 max-w-lg">
                 {t.intro.title} <em className="italic-accent text-red">{t.intro.accent}</em>
               </h2>

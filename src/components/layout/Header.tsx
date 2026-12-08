@@ -8,6 +8,7 @@ import type { Locale } from '@/i18n/config'
 import { localePath } from '@/i18n/config'
 import { LocaleSwitcher } from './LocaleSwitcher'
 import { ArrowRight, Close, Menu } from '@/components/ui/icons'
+import Image from 'next/image'
 
 type NavChild = { label: string; path: string; description?: string }
 type NavItem = { label: string; path: string; children?: NavChild[] }
@@ -93,12 +94,7 @@ export function Header({ locale, nav, labels }: HeaderProps) {
             className="group flex items-baseline gap-2.5"
             aria-label="DSS Deutsche SprachSchule"
           >
-            <span className="text-[1.55rem] font-bold leading-none tracking-[-0.06em]">DSS</span>
-            <span className="hidden text-[0.58rem] font-medium uppercase leading-[1.3] tracking-[0.2em] opacity-55 sm:block">
-              Deutsche
-              <br />
-              SprachSchule
-            </span>
+            <Image src="/images/logo.png" alt="DSS Deutsche SprachSchule" width={150} height={70} />
           </Link>
 
           <nav className="hidden items-center gap-7 lg:flex" aria-label="Main">
@@ -172,8 +168,8 @@ export function Header({ locale, nav, labels }: HeaderProps) {
           </nav>
 
           <div className="flex items-center gap-4">
-            <LocaleSwitcher current={locale} label={labels.language} tone="dark" className="hidden sm:flex" />
-            <Link
+            <LocaleSwitcher current={locale} label={labels.language} tone="dark" className="hidden sm:flex mr-4" />
+            {/* <Link
               href={localePath(locale, '/cars')}
               className="hidden items-center gap-2 text-[0.7rem] font-medium uppercase tracking-[0.16em] xl:flex"
             >
@@ -182,10 +178,10 @@ export function Header({ locale, nav, labels }: HeaderProps) {
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-gold" />
               </span>
               {labels.cars}
-            </Link>
+            </Link> */}
             <Link
               href={localePath(locale, '/contact')}
-              className={`hidden items-center gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 md:flex ${
+              className={`hidden items-center gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 border px-3 py-2 md:flex ${
                 solid ? 'text-ink hover:text-red' : 'text-paper hover:text-gold'
               }`}
             >

@@ -41,7 +41,7 @@ export function LocaleSwitcher({ current, label, tone = 'light', className = '' 
                     ? 'text-red'
                     : 'text-gold'
                   : tone === 'dark'
-                    ? 'text-ink/45 hover:text-ink'
+                    ? 'text-gold/70 hover:text-gold'
                     : 'text-paper/45 hover:text-paper'
               }`}
             >
